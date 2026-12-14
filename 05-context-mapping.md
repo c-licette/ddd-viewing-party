@@ -16,4 +16,4 @@
 ## Relations écartées
 
 - **Separate Ways** entre *Bars partenaires* et *Calendrier esport* : ces deux contextes n'ont aucune raison de communiquer.
-- **Big Ball of Mud** : c'est ce que le découpage cherche à éviter. Un seul modèle « Match » partagé partout mélangerait les données de compétition et les données d'organisation.
+
