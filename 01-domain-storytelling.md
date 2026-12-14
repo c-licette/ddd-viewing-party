@@ -22,12 +22,6 @@
 | 10 | Groupe responsable VP | désigne un | Référent (un encadrant disponible) | |
 | 11 | Groupe responsable VP | confirme la | Viewing Party (confirmée) | |
 
-## Règles de la notation respectées
-
-- **Chaque acteur n'apparaît qu'une fois.** Le groupe responsable VP réalise plusieurs activités : toutes ses flèches partent du même pictogramme.
-- **Les work objects sont répétés** à chaque action qui les touche. La Viewing Party apparaît trois fois, à trois états différents.
-- **Aucun conditionnel.** Le refus d'un bar et le désistement du référent sont des scénarios à part. Ils sont traités dans l'Event Storming (policies « solliciter un autre bar » et « désigner un remplaçant »).
-
 ## Ce que le récit fait ressortir
 
 - **Deux sources d'information externes** : le fournisseur des matchs (un système) et le gérant du bar (une personne contactée hors application).
